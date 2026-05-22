@@ -1,0 +1,438 @@
+.container-main{
+    display: grid;
+    grid-template-columns:1fr 5fr 1fr ;
+    grid-template-rows: 2fr 2fr 3fr 4fr 3fr 2fr;
+}
+
+
+.navbar{
+    grid-column:1/4 ;
+    grid-row:1/2 ;
+    /* border: 1px solid red; */
+    min-height: 150px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.nav-head{
+    display: flex;
+    
+}
+.nav-head img{
+    width: 30px;
+    height: 30px;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+.navbar h1{
+    color: orangered;
+    font-family: sans-serif;
+    /* margin-left: 50px; */
+    margin-top: 30px;
+}
+
+
+.nav-head a{
+text-decoration: none;
+color: black;
+margin-top: 40px;
+
+}
+.lang{
+    margin-left: 450px;
+
+}
+.cart {
+    margin-left: 25px;
+}
+.user{
+    margin-left: 25px;
+}
+.nav-head button{
+    width: 150px;
+    height: 35px;
+    margin-top: 35px;
+    margin-left: 25px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    /* border: 1px solid; */
+    border-radius: 100px;
+}
+.nav-foot{
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.nav-foot a{
+    text-decoration: none;
+    color: black;
+
+}
+a:hover{
+
+    text-decoration: underline;
+      text-decoration-color: #ff5733;
+
+}
+
+.a-left{
+    margin-left: 10px;
+}
+.a-right{
+    margin-left: 10px;
+}
+.work{
+    margin-left: 200px;
+}
+
+.main{
+    grid-row: 2/3;
+    grid-column: 2/3;
+    
+    padding-left: 100px;
+    /* padding-top: 10px; */
+    
+}
+
+
+.main-a{
+    display: flex;
+    font-size: xx-large;
+gap: 20px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.icon-ai{
+    margin-left: -30px;
+
+}
+.product{
+color: orangered;
+text-decoration: underline;
+text-decoration-color:orangered ;
+}
+.main-input{
+    padding-top: 20px;
+    border: 2px solid orangered;
+margin-right: 150px;
+margin-left: -50px;
+width: 760px;
+    height: 130px;
+    border: 2px solid orangered;
+    border-radius: 20px;
+    padding-top: 0%;
+padding-bottom: 5px;
+margin-top: 10px;
+}
+
+.main-input input{
+    border: none;
+    width: 740px;
+    height: 100px;
+/* border: 1px solid orangered; */
+margin-top: 3px;
+margin-left: 6px;
+}
+
+
+.input-image i{
+margin-left: -50px;
+margin-left:20px ;
+
+
+}
+.input-image a{
+    text-decoration: none;
+    color: black;
+
+    
+}
+.input-image :hover{
+    text-decoration: underline;
+    text-decoration-color:orangered ;
+color: rgb(-0, -0, -0);
+}
+.main-cards{
+grid-row: 3/4;
+grid-column: 1/4;
+/* border: 1px solid red; */
+background-color: rgb(238, 237, 237);
+}
+.top-deals{
+    display: flex;
+}
+.top-deals h2{
+margin-left: 50px;
+
+}
+.top-deals button{
+    margin-left: 1000px;
+margin-top:10px ;
+height: 50px;
+border: none;
+width: 100px;
+font-size: large;
+
+}
+.top-deals i{
+    margin-top: 27px ;
+    margin-left: -10px;
+font-size: large;
+}
+.cards-p p{
+    margin-left: 50px;
+    color: rgb(133, 132, 132);
+margin-top: -10px;
+}
+
+.parent-card{
+    display: flex;
+    /* border: 1px solid red; */
+}
+.card-1{
+
+width: 220px;
+height: 230px;
+}  
+.card-2{
+
+width: 220px;
+height: 230px;
+}  
+.card-3{
+/* border: 1px solid green; */
+width: 220px;
+height: 230px;
+}  
+.card-4{
+/* border: 1px solid green; */
+width: 220px;
+height: 230px;
+}  
+.card-5{
+/* border: 1px solid green; */
+width: 220px;
+height: 230px;
+}  
+.card-6{
+/* border: 1px solid green; */
+width: 220px;
+height: 230px;
+}  
+
+.card-img{
+    width: 200px;
+    height: 190px;
+   
+margin-left: 20px;
+
+}
+
+.card-img img{
+    
+    width: 200px;
+    height: 190px;
+    
+}
+
+.parent-card h3{
+    color: red;
+    margin-top: -2px;
+    margin-left: 70px;
+}
+.parent-card p{
+    margin-top: -18px;
+    margin-left: 10px;
+}
+.card-img :hover{
+    animation: fade-in 2s ease-out forwards;    
+}
+@keyframes fade-in{
+    0%{
+        transform: scale(1.2);
+    }
+}
+.main-cards-2{
+    grid-column: 1/4;
+    grid-row: 4/5;
+background-color: rgb(238, 237, 237);
+margin-top: 100px;
+
+}
+.main-cards-2 h4{
+    margin-left: 10px;
+}
+
+.main-cards-3{
+    grid-row: 5/6;
+    grid-column: 1/4;
+background-color: rgb(238, 237, 237);
+}
+.main-cards-3 h4{
+    margin-left: 10px;
+}
+.footer{
+    grid-column: 1/4;
+    grid-row: 6/7;
+    /* border: 1px solid rebeccapurple; */
+}
+.footer p{
+    text-align: center;
+    margin-top: 50px;
+    color: orangered;
+}
+.footer-items{
+    display:flex ;
+    /* justify-content: space-between; */
+    gap: 80px;
+}
+.item-1{
+    margin-left: 180px;
+
+}
+.footer a{
+    text-decoration: none;
+    color: gray;
+display: block;
+margin-top: 10px;
+}
+
+
+
+
+@media (max-width: 768px){
+
+.nav-head{
+    flex-direction: column;
+    align-items: center;
+}
+
+.lang,
+.cart,
+.user,
+.work{
+    margin-left: 0;
+}
+
+.nav-head button{
+    margin-left: 0;
+}
+
+.nav-foot{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 40px;
+    align-items: center;
+
+}
+}
+
+
+@media (max-width:768px){
+
+.main{
+    padding-left: 10px;
+}
+
+.main-a{
+    font-size: large;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.main-input{
+    width: 95%;
+    margin-left: 0;
+    margin-right: 0;
+    /* height: auto; */
+}
+
+.main-input input{
+    width: 95%;
+    height: 60px;
+}
+
+}
+
+@media (max-width:768px){
+
+    .main-cards{
+        margin-top: -600px;
+    }
+.parent-card{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4,
+.card-5,
+.card-6{
+    width: 45%;
+    
+}
+
+/* .card-img, */
+.card-img img{
+    width: 100%;
+    height: auto;
+}
+.main-cards h3{
+margin-top: 8px
+}
+.main-cards-2{
+        /* margin-top: -1000px; */
+
+}
+.main-cards-3{
+        /* margin-top: -1950px; */
+
+}
+.main-cards-2 pre{
+    display: none;
+}
+.main-cards-3 pre{
+    display: none;
+}
+.main-cards-2 h3{
+    display: none;
+}
+.main-cards-3 h3{
+    display: none;
+}
+.main-cards-3 img{
+       width: 100%;
+    height: auto;
+}
+}
+
+@media (max-width:768px){
+.footer{
+    /* margin-top: -2000px; */
+}
+
+.footer-items{
+    flex-direction: column;
+    gap: 30px;
+    align-items: center; 
+}
+
+.item-1{
+    margin-left: 0;
+}
+.item-2{
+    margin-left: 0;
+}
+.item-3{
+    margin-left: 0;
+}
+.item-4{
+    margin-left: 0;
+}
+
+}
